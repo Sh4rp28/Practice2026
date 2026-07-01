@@ -1,0 +1,16 @@
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\bin\Debug\net10.0-windows\MinimumSpanningTree.exe
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\bin\Debug\net10.0-windows\MinimumSpanningTree.deps.json
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\bin\Debug\net10.0-windows\MinimumSpanningTree.runtimeconfig.json
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\bin\Debug\net10.0-windows\MinimumSpanningTree.dll
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\bin\Debug\net10.0-windows\MinimumSpanningTree.pdb
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.MainForm.resources
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.AssemblyInfo.cs
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.dll
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\refint\MinimumSpanningTree.dll
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.pdb
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\MinimumSpanningTree.genruntimeconfig.cache
+C:\Users\Admin\source\repos\MinimumSpanningTree\MinimumSpanningTree\obj\Debug\net10.0-windows\ref\MinimumSpanningTree.dll
